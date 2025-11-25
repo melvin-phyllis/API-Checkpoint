@@ -1,21 +1,59 @@
-# React + Vite
+# Annuaire Utilisateurs
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Une application web moderne et responsive conçue avec React et Vite pour visualiser et explorer des données utilisateurs. Ce projet démontre l'intégration d'API RESTful avec une interface utilisateur premium, offrant une expérience fluide et soignée.
 
-Currently, two official plugins are available:
+## Fonctionnalités
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+*   **Récupération Dynamique de Données** : Affiche les données utilisateurs en temps réel depuis une API distante via Axios.
+*   **Mise en Page Responsive** : Une grille élégante de cartes utilisateurs adaptée à toutes les tailles d'écran (Mobile, Tablette, Bureau).
+*   **Détails Interactifs** : Cliquez sur un utilisateur pour révéler des informations de profil complètes (Entreprise, Adresse, Contact) dans une interface modale soignée.
+*   **UI/UX Premium** : Stylisé avec **Tailwind CSS 4** et **DaisyUI 5**, utilisant le thème professionnel 'Corporate' pour une esthétique propre et orientée business.
+*   **Performance Optimisée** : Construit sur Vite pour des builds de développement et de production ultra-rapides.
 
-## React Compiler
+## Stack Technique
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+*   **Frontend** : React 19
+*   **Outil de Build** : Vite
+*   **Style** : Tailwind CSS 4, DaisyUI 5
+*   **Client HTTP** : Axios
 
-## Expanding the ESLint configuration
+## Pour Commencer
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prérequis
 
+*   Node.js (Dernière version LTS recommandée)
+*   npm ou yarn
 
+### Installation
 
+1.  Cloner le dépôt :
+    ```bash
+    git clone https://github.com/melvin-phyllis/API-Checkpoint.git
+    ```
+2.  Naviguer dans le dossier du projet :
+    ```bash
+    cd API-Checkpoint
+    ```
+3.  Installer les dépendances :
+    ```bash
+    npm install
+    ```
 
-https://jsonplaceholder.org/posts
+### Lancer l'Application
+
+Démarrer le serveur de développement :
+
+```bash
+npm run dev
+```
+
+Ouvrez votre navigateur et naviguez vers `http://localhost:5173` (ou le port indiqué dans votre terminal).
+
+## Structure du Projet
+
+*   `src/components` : Contient les composants UI réutilisables comme `UserList` (grille principale) et `OpenModal` (vue détaillée).
+*   `src/controllers` : Gère la logique API et la récupération des données.
+*   `src/css` : Styles globaux et configuration Tailwind/DaisyUI.
+
+---
+*Conçu avec précision et souci du détail.*
